@@ -1,0 +1,484 @@
+asset_id,hostname,ip,asset_type,os,business_unit,owner,criticality,internet_exposed,environment,patch_group,maintenance_window
+EDGE-01,vpn-ivt-01,198.51.100.11,edge,Connect Secure,IT,netops@halvorsen.example,5,yes,prod,PG-EDGE,Sat 23:00-03:00
+EDGE-02,sma-remote-01,198.51.100.12,edge,SMA1000,IT,netops@halvorsen.example,4,yes,prod,PG-EDGE,Sat 23:00-03:00
+EDGE-03,ns-gw-01,198.51.100.13,edge,NetScaler ADC/Gateway,IT,netops@halvorsen.example,4,yes,prod,PG-EDGE,Sat 23:00-03:00
+EDGE-04,ns-gw-02,198.51.100.14,edge,NetScaler ADC/Gateway,IT,netops@halvorsen.example,4,yes,prod,PG-EDGE,Sat 23:00-03:00
+EDGE-05,fw-hq-01,198.51.100.15,edge,PA-Series (PAN-OS),IT,netops@halvorsen.example,5,yes,prod,PG-EDGE,Sat 23:00-03:00
+EDGE-06,fw-hq-02,198.51.100.16,edge,PA-Series (PAN-OS),IT,netops@halvorsen.example,5,yes,prod,PG-EDGE,Sat 23:00-03:00
+EDGE-07,fw-br-01,198.51.100.17,edge,FortiGate (FortiOS),IT,netops@halvorsen.example,4,yes,prod,PG-EDGE,Sat 23:00-03:00
+EDGE-08,fw-br-02,198.51.100.18,edge,FortiGate (FortiOS),IT,netops@halvorsen.example,4,yes,prod,PG-EDGE,Sat 23:00-03:00
+EDGE-09,fw-br-03,198.51.100.19,edge,FortiGate (FortiOS),IT,netops@halvorsen.example,4,yes,prod,PG-EDGE,Sat 23:00-03:00
+EDGE-10,asa-dc-01,198.51.100.20,edge,Secure Firewall ASA,IT,netops@halvorsen.example,4,yes,prod,PG-EDGE,Sat 23:00-03:00
+EDGE-11,f5-apm-01,198.51.100.21,edge,BIG-IP APM,IT,netops@halvorsen.example,4,yes,prod,PG-EDGE,Sat 23:00-03:00
+EDGE-12,cp-gw-01,198.51.100.22,edge,Quantum Security Gateway,IT,netops@halvorsen.example,4,yes,prod,PG-EDGE,Sat 23:00-03:00
+EDGE-13,junos-wan-01,198.51.100.23,edge,MX (Junos OS),IT,netops@halvorsen.example,4,yes,prod,PG-EDGE,Sat 23:00-03:00
+EDGE-14,junos-wan-02,198.51.100.24,edge,MX (Junos OS),IT,netops@halvorsen.example,4,yes,prod,PG-EDGE,Sat 23:00-03:00
+SRV-0001,esx-01.dc1,10.20.0.2,server,VMware ESXi,IT,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0002,esx-02.dc1,10.20.0.3,server,VMware ESXi,IT,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0003,esx-03.dc1,10.20.0.4,server,VMware ESXi,IT,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0004,esx-04.dc1,10.20.0.5,server,VMware ESXi,IT,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0005,esx-05.dc1,10.20.0.6,server,VMware ESXi,IT,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0006,esx-06.dc1,10.20.0.7,server,VMware ESXi,IT,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0007,esx-07.dc1,10.20.0.8,server,VMware ESXi,IT,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0008,esx-08.dc1,10.20.0.9,server,VMware ESXi,IT,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0009,esx-09.dc1,10.20.0.10,server,VMware ESXi,IT,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0010,esx-10.dc1,10.20.0.11,server,VMware ESXi,IT,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0011,esx-11.dc1,10.20.0.12,server,VMware ESXi,IT,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0012,esx-12.dc1,10.20.0.13,server,VMware ESXi,IT,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0013,esx-13.dc1,10.20.0.14,server,VMware ESXi,IT,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0014,esx-14.dc1,10.20.0.15,server,VMware ESXi,IT,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0015,esx-15.dc1,10.20.0.16,server,VMware ESXi,IT,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0016,esx-16.dc1,10.20.0.17,server,VMware ESXi,IT,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0017,esx-17.dc1,10.20.0.18,server,VMware ESXi,IT,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0018,esx-18.dc1,10.20.0.19,server,VMware ESXi,IT,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0019,vcsa-01.dc1,10.20.0.20,server,VMware vCenter,IT,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0020,vcsa-02.dc1,10.20.0.21,server,VMware vCenter,IT,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0021,sp-01.dc1,10.20.0.22,server,Windows Server 2022,Operations,infra@halvorsen.example,4,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0022,sp-02.dc1,10.20.0.23,server,Windows Server 2022,Operations,infra@halvorsen.example,4,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0023,sp-03.dc1,10.20.0.24,server,Windows Server 2022,Operations,infra@halvorsen.example,4,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0024,sp-04.dc1,10.20.0.25,server,Windows Server 2022,Operations,infra@halvorsen.example,4,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0025,sql-01.dc1,10.20.0.26,server,Windows Server 2019,Finance,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0026,sql-02.dc1,10.20.0.27,server,Windows Server 2019,Finance,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0027,sql-03.dc1,10.20.0.28,server,Windows Server 2019,Finance,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0028,sql-04.dc1,10.20.0.29,server,Windows Server 2019,Finance,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0029,sql-05.dc1,10.20.0.30,server,Windows Server 2019,Finance,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0030,sql-06.dc1,10.20.0.31,server,Windows Server 2019,Finance,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0031,sql-07.dc1,10.20.0.32,server,Windows Server 2019,Finance,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0032,sql-08.dc1,10.20.0.33,server,Windows Server 2019,Finance,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0033,wiki-01.dc1,10.20.0.34,server,Ubuntu 22.04,Engineering,infra@halvorsen.example,3,no,prod,PG-LEGACY,
+SRV-0034,wiki-02.dc1,10.20.0.35,server,Ubuntu 22.04,Engineering,infra@halvorsen.example,3,no,prod,PG-LEGACY,
+SRV-0035,web-01.dc1,10.20.0.36,server,RHEL 9,Sales,infra@halvorsen.example,4,yes,prod,PG-DMZ,Thu 22:00-02:00
+SRV-0036,web-02.dc1,10.20.0.37,server,RHEL 9,Sales,infra@halvorsen.example,4,yes,prod,PG-DMZ,Thu 22:00-02:00
+SRV-0037,web-03.dc1,10.20.0.38,server,RHEL 9,Sales,infra@halvorsen.example,4,yes,prod,PG-DMZ,Thu 22:00-02:00
+SRV-0038,web-04.dc1,10.20.0.39,server,RHEL 9,Sales,infra@halvorsen.example,4,yes,prod,PG-DMZ,Thu 22:00-02:00
+SRV-0039,web-05.dc1,10.20.0.40,server,RHEL 9,Sales,infra@halvorsen.example,4,yes,prod,PG-DMZ,Thu 22:00-02:00
+SRV-0040,web-06.dc1,10.20.0.41,server,RHEL 9,Sales,infra@halvorsen.example,4,yes,prod,PG-DMZ,Thu 22:00-02:00
+SRV-0041,web-07.dc1,10.20.0.42,server,RHEL 9,Sales,infra@halvorsen.example,4,yes,prod,PG-DMZ,Thu 22:00-02:00
+SRV-0042,web-08.dc1,10.20.0.43,server,RHEL 9,Sales,infra@halvorsen.example,4,yes,prod,PG-DMZ,Thu 22:00-02:00
+SRV-0043,web-09.dc1,10.20.0.44,server,RHEL 9,Sales,infra@halvorsen.example,4,yes,prod,PG-DMZ,Thu 22:00-02:00
+SRV-0044,web-10.dc1,10.20.0.45,server,RHEL 9,Sales,infra@halvorsen.example,4,yes,prod,PG-DMZ,Thu 22:00-02:00
+SRV-0045,mq-01.dc1,10.20.0.46,server,RHEL 8,Operations,infra@halvorsen.example,4,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0046,mq-02.dc1,10.20.0.47,server,RHEL 8,Operations,infra@halvorsen.example,4,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0047,mq-03.dc1,10.20.0.48,server,RHEL 8,Operations,infra@halvorsen.example,4,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0048,mq-04.dc1,10.20.0.49,server,RHEL 8,Operations,infra@halvorsen.example,4,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0049,ebs-01.dc1,10.20.0.50,server,Oracle Linux 8,Finance,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0050,ebs-02.dc1,10.20.0.51,server,Oracle Linux 8,Finance,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0051,ebs-03.dc1,10.20.0.52,server,Oracle Linux 8,Finance,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0052,sftp-01.dc1,10.20.0.53,server,Windows Server 2019,Operations,infra@halvorsen.example,4,yes,prod,PG-DMZ,Thu 22:00-02:00
+SRV-0053,sftp-02.dc1,10.20.0.54,server,Windows Server 2019,Operations,infra@halvorsen.example,4,yes,prod,PG-DMZ,Thu 22:00-02:00
+SRV-0054,nms-01.dc1,10.20.0.55,server,Windows Server 2019,IT,infra@halvorsen.example,4,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0055,app-01.dc1,10.20.0.56,server,Ubuntu 24.04,Engineering,infra@halvorsen.example,3,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0056,app-02.dc1,10.20.0.57,server,Ubuntu 24.04,Engineering,infra@halvorsen.example,3,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0057,app-03.dc1,10.20.0.58,server,Ubuntu 24.04,Engineering,infra@halvorsen.example,3,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0058,app-04.dc1,10.20.0.59,server,Ubuntu 24.04,Engineering,infra@halvorsen.example,3,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0059,app-05.dc1,10.20.0.60,server,Ubuntu 24.04,Engineering,infra@halvorsen.example,3,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0060,app-06.dc1,10.20.0.61,server,Ubuntu 24.04,Engineering,infra@halvorsen.example,3,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0061,app-07.dc1,10.20.0.62,server,Ubuntu 24.04,Engineering,infra@halvorsen.example,3,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0062,app-08.dc1,10.20.0.63,server,Ubuntu 24.04,Engineering,infra@halvorsen.example,3,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0063,app-09.dc1,10.20.0.64,server,Ubuntu 24.04,Engineering,infra@halvorsen.example,3,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0064,app-10.dc1,10.20.0.65,server,Ubuntu 24.04,Engineering,infra@halvorsen.example,3,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0065,app-11.dc1,10.20.0.66,server,Ubuntu 24.04,Engineering,infra@halvorsen.example,3,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0066,app-12.dc1,10.20.0.67,server,Ubuntu 24.04,Engineering,infra@halvorsen.example,3,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0067,app-13.dc1,10.20.0.68,server,Ubuntu 24.04,Engineering,infra@halvorsen.example,3,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0068,app-14.dc1,10.20.0.69,server,Ubuntu 24.04,Engineering,infra@halvorsen.example,3,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0069,img-01.dc1,10.20.0.70,server,Ubuntu 24.04,Marketing,infra@halvorsen.example,3,yes,prod,PG-DMZ,Thu 22:00-02:00
+SRV-0070,img-02.dc1,10.20.0.71,server,Ubuntu 24.04,Marketing,infra@halvorsen.example,3,yes,prod,PG-DMZ,Thu 22:00-02:00
+SRV-0071,img-03.dc1,10.20.0.72,server,Ubuntu 24.04,Marketing,infra@halvorsen.example,3,yes,prod,PG-DMZ,Thu 22:00-02:00
+SRV-0072,img-04.dc1,10.20.0.73,server,Ubuntu 24.04,Marketing,infra@halvorsen.example,3,yes,prod,PG-DMZ,Thu 22:00-02:00
+SRV-0073,img-05.dc1,10.20.0.74,server,Ubuntu 24.04,Marketing,infra@halvorsen.example,3,yes,prod,PG-DMZ,Thu 22:00-02:00
+SRV-0074,img-06.dc1,10.20.0.75,server,Ubuntu 24.04,Marketing,infra@halvorsen.example,3,yes,prod,PG-DMZ,Thu 22:00-02:00
+SRV-0075,gpu-01.dc1,10.20.0.76,server,Ubuntu 24.04,Engineering,infra@halvorsen.example,4,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0076,gpu-02.dc1,10.20.0.77,server,Ubuntu 24.04,Engineering,infra@halvorsen.example,4,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0077,gpu-03.dc1,10.20.0.78,server,Ubuntu 24.04,Engineering,infra@halvorsen.example,4,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0078,gpu-04.dc1,10.20.0.79,server,Ubuntu 24.04,Engineering,infra@halvorsen.example,4,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0079,gpu-05.dc1,10.20.0.80,server,Ubuntu 24.04,Engineering,infra@halvorsen.example,4,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0080,gpu-06.dc1,10.20.0.81,server,Ubuntu 24.04,Engineering,infra@halvorsen.example,4,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0081,media-01.dc1,10.20.0.82,server,Debian 12,Marketing,infra@halvorsen.example,2,no,prod,PG-LEGACY,
+SRV-0082,files-01.dc1,10.20.0.83,server,Debian 12,Operations,infra@halvorsen.example,2,no,prod,PG-LEGACY,
+SRV-0083,kpi-01.dc1,10.20.0.84,server,Ubuntu 22.04,Operations,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0084,dc-01.dc1,10.20.0.85,server,Windows Server 2022,IT,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0085,dc-02.dc1,10.20.0.86,server,Windows Server 2022,IT,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0086,dc-03.dc1,10.20.0.87,server,Windows Server 2022,IT,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0087,dc-04.dc1,10.20.0.88,server,Windows Server 2022,IT,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0088,dc-05.dc1,10.20.0.89,server,Windows Server 2022,IT,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0089,dc-06.dc1,10.20.0.90,server,Windows Server 2022,IT,infra@halvorsen.example,5,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0090,util-01.dc1,10.20.0.91,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0091,util-02.dc1,10.20.0.92,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0092,util-03.dc1,10.20.0.93,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0093,util-04.dc1,10.20.0.94,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0094,util-05.dc1,10.20.0.95,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0095,util-06.dc1,10.20.0.96,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0096,util-07.dc1,10.20.0.97,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0097,util-08.dc1,10.20.0.98,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0098,util-09.dc1,10.20.0.99,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0099,util-10.dc1,10.20.0.100,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0100,util-11.dc1,10.20.0.101,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0101,util-12.dc1,10.20.0.102,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0102,util-13.dc1,10.20.0.103,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0103,util-14.dc1,10.20.0.104,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0104,util-15.dc1,10.20.0.105,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0105,util-16.dc1,10.20.0.106,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0106,util-17.dc1,10.20.0.107,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0107,util-18.dc1,10.20.0.108,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0108,util-19.dc1,10.20.0.109,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0109,util-20.dc1,10.20.0.110,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0110,util-21.dc1,10.20.0.111,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0111,util-22.dc1,10.20.0.112,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0112,util-23.dc1,10.20.0.113,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0113,util-24.dc1,10.20.0.114,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0114,util-25.dc1,10.20.0.115,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0115,util-26.dc1,10.20.0.116,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0116,util-27.dc1,10.20.0.117,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0117,util-28.dc1,10.20.0.118,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0118,util-29.dc1,10.20.0.119,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0119,util-30.dc1,10.20.0.120,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0120,util-31.dc1,10.20.0.121,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0121,util-32.dc1,10.20.0.122,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0122,util-33.dc1,10.20.0.123,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0123,util-34.dc1,10.20.0.124,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0124,util-35.dc1,10.20.0.125,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0125,util-36.dc1,10.20.0.126,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0126,util-37.dc1,10.20.0.127,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0127,util-38.dc1,10.20.0.128,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0128,util-39.dc1,10.20.0.129,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0129,util-40.dc1,10.20.0.130,server,Windows Server 2019,IT,infra@halvorsen.example,2,no,prod,PG-DC-PROD,Sun 02:00-06:00
+SRV-0130,lnx-01.dc1,10.20.0.131,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0131,lnx-02.dc1,10.20.0.132,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0132,lnx-03.dc1,10.20.0.133,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0133,lnx-04.dc1,10.20.0.134,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0134,lnx-05.dc1,10.20.0.135,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0135,lnx-06.dc1,10.20.0.136,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0136,lnx-07.dc1,10.20.0.137,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0137,lnx-08.dc1,10.20.0.138,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0138,lnx-09.dc1,10.20.0.139,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0139,lnx-10.dc1,10.20.0.140,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0140,lnx-11.dc1,10.20.0.141,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0141,lnx-12.dc1,10.20.0.142,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0142,lnx-13.dc1,10.20.0.143,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0143,lnx-14.dc1,10.20.0.144,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0144,lnx-15.dc1,10.20.0.145,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0145,lnx-16.dc1,10.20.0.146,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0146,lnx-17.dc1,10.20.0.147,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0147,lnx-18.dc1,10.20.0.148,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0148,lnx-19.dc1,10.20.0.149,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0149,lnx-20.dc1,10.20.0.150,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0150,lnx-21.dc1,10.20.0.151,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0151,lnx-22.dc1,10.20.0.152,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0152,lnx-23.dc1,10.20.0.153,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0153,lnx-24.dc1,10.20.0.154,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0154,lnx-25.dc1,10.20.0.155,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0155,lnx-26.dc1,10.20.0.156,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0156,lnx-27.dc1,10.20.0.157,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0157,lnx-28.dc1,10.20.0.158,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0158,lnx-29.dc1,10.20.0.159,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0159,lnx-30.dc1,10.20.0.160,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0160,lnx-31.dc1,10.20.0.161,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0161,lnx-32.dc1,10.20.0.162,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0162,lnx-33.dc1,10.20.0.163,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0163,lnx-34.dc1,10.20.0.164,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0164,lnx-35.dc1,10.20.0.165,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0165,lnx-36.dc1,10.20.0.166,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0166,lnx-37.dc1,10.20.0.167,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0167,lnx-38.dc1,10.20.0.168,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0168,lnx-39.dc1,10.20.0.169,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+SRV-0169,lnx-40.dc1,10.20.0.170,server,RHEL 9,Engineering,infra@halvorsen.example,2,no,dev,PG-DC-DEV,Wed 20:00-23:00
+WKS-0001,lt-ope-0001,10.40.0.2,workstation,Windows 11,Operations,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0002,lt-mar-0002,10.40.0.3,workstation,Windows 11,Marketing,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0003,lt-sec-0003,10.40.0.4,workstation,Windows 11,Security,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0004,lt-fin-0004,10.40.0.5,workstation,Windows 11,Finance,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0005,lt-leg-0005,10.40.0.6,workstation,Windows 11,Legal,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0006,lt-sec-0006,10.40.0.7,workstation,Windows 11,Security,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0007,lt-leg-0007,10.40.0.8,workstation,Windows 11,Legal,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0008,lt-ope-0008,10.40.0.9,workstation,Windows 11,Operations,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0009,lt-sup-0009,10.40.0.10,workstation,Windows 11,Support,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0010,lt-it-0010,10.40.0.11,workstation,Windows 11,IT,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0011,lt-sup-0011,10.40.0.12,workstation,Windows 11,Support,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0012,lt-it-0012,10.40.0.13,workstation,Windows 11,IT,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0013,lt-sal-0013,10.40.0.14,workstation,Windows 11,Sales,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0014,lt-leg-0014,10.40.0.15,workstation,Windows 11,Legal,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0015,lt-eng-0015,10.40.0.16,workstation,Windows 11,Engineering,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0016,lt-sup-0016,10.40.0.17,workstation,Windows 11,Support,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0017,lt-eng-0017,10.40.0.18,workstation,Windows 11,Engineering,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0018,lt-fin-0018,10.40.0.19,workstation,Windows 11,Finance,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0019,lt-leg-0019,10.40.0.20,workstation,Windows 11,Legal,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0020,lt-it-0020,10.40.0.21,workstation,Windows 11,IT,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0021,lt-fin-0021,10.40.0.22,workstation,Windows 11,Finance,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0022,lt-leg-0022,10.40.0.23,workstation,Windows 11,Legal,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0023,lt-fin-0023,10.40.0.24,workstation,Windows 11,Finance,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0024,lt-eng-0024,10.40.0.25,workstation,Windows 11,Engineering,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0025,lt-leg-0025,10.40.0.26,workstation,Windows 11,Legal,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0026,lt-sup-0026,10.40.0.27,workstation,Windows 11,Support,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0027,lt-eng-0027,10.40.0.28,workstation,Windows 11,Engineering,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0028,lt-sup-0028,10.40.0.29,workstation,Windows 11,Support,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0029,lt-sec-0029,10.40.0.30,workstation,Windows 11,Security,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0030,lt-sup-0030,10.40.0.31,workstation,Windows 11,Support,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0031,lt-eng-0031,10.40.0.32,workstation,Windows 11,Engineering,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0032,lt-sec-0032,10.40.0.33,workstation,Windows 11,Security,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0033,lt-sup-0033,10.40.0.34,workstation,Windows 11,Support,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0034,lt-mar-0034,10.40.0.35,workstation,Windows 11,Marketing,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0035,lt-hr-0035,10.40.0.36,workstation,Windows 11,HR,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0036,lt-leg-0036,10.40.0.37,workstation,Windows 11,Legal,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0037,lt-ope-0037,10.40.0.38,workstation,Windows 11,Operations,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0038,lt-leg-0038,10.40.0.39,workstation,Windows 11,Legal,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0039,lt-it-0039,10.40.0.40,workstation,Windows 11,IT,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0040,lt-sal-0040,10.40.0.41,workstation,Windows 11,Sales,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0041,lt-leg-0041,10.40.0.42,workstation,Windows 11,Legal,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0042,lt-mar-0042,10.40.0.43,workstation,Windows 11,Marketing,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0043,lt-it-0043,10.40.0.44,workstation,Windows 11,IT,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0044,lt-hr-0044,10.40.0.45,workstation,Windows 11,HR,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0045,lt-sup-0045,10.40.0.46,workstation,Windows 11,Support,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0046,lt-hr-0046,10.40.0.47,workstation,Windows 11,HR,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0047,lt-sec-0047,10.40.0.48,workstation,Windows 11,Security,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0048,lt-sec-0048,10.40.0.49,workstation,Windows 11,Security,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0049,lt-ope-0049,10.40.0.50,workstation,Windows 11,Operations,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0050,lt-it-0050,10.40.0.51,workstation,Windows 11,IT,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0051,lt-sec-0051,10.40.0.52,workstation,Windows 11,Security,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0052,lt-eng-0052,10.40.0.53,workstation,Windows 11,Engineering,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0053,lt-hr-0053,10.40.0.54,workstation,Windows 11,HR,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0054,lt-mar-0054,10.40.0.55,workstation,Windows 11,Marketing,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0055,lt-sec-0055,10.40.0.56,workstation,Windows 11,Security,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0056,lt-sal-0056,10.40.0.57,workstation,Windows 11,Sales,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0057,lt-mar-0057,10.40.0.58,workstation,Windows 11,Marketing,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0058,lt-sec-0058,10.40.0.59,workstation,Windows 11,Security,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0059,lt-hr-0059,10.40.0.60,workstation,Windows 11,HR,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0060,lt-sal-0060,10.40.0.61,workstation,Windows 11,Sales,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0061,lt-sec-0061,10.40.0.62,workstation,Windows 11,Security,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0062,lt-ope-0062,10.40.0.63,workstation,Windows 11,Operations,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0063,lt-sal-0063,10.40.0.64,workstation,Windows 11,Sales,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0064,lt-fin-0064,10.40.0.65,workstation,Windows 11,Finance,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0065,lt-hr-0065,10.40.0.66,workstation,Windows 11,HR,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0066,lt-sal-0066,10.40.0.67,workstation,Windows 11,Sales,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0067,lt-hr-0067,10.40.0.68,workstation,Windows 11,HR,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0068,lt-sal-0068,10.40.0.69,workstation,Windows 11,Sales,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0069,lt-it-0069,10.40.0.70,workstation,Windows 11,IT,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0070,lt-hr-0070,10.40.0.71,workstation,Windows 11,HR,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0071,lt-eng-0071,10.40.0.72,workstation,Windows 11,Engineering,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0072,lt-mar-0072,10.40.0.73,workstation,Windows 11,Marketing,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0073,lt-hr-0073,10.40.0.74,workstation,Windows 11,HR,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0074,lt-sal-0074,10.40.0.75,workstation,Windows 11,Sales,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0075,lt-ope-0075,10.40.0.76,workstation,Windows 11,Operations,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0076,lt-fin-0076,10.40.0.77,workstation,Windows 11,Finance,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0077,lt-ope-0077,10.40.0.78,workstation,Windows 11,Operations,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0078,lt-sal-0078,10.40.0.79,workstation,Windows 11,Sales,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0079,lt-sec-0079,10.40.0.80,workstation,Windows 11,Security,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0080,lt-sec-0080,10.40.0.81,workstation,Windows 11,Security,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0081,lt-ope-0081,10.40.0.82,workstation,Windows 11,Operations,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0082,lt-sup-0082,10.40.0.83,workstation,Windows 11,Support,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0083,lt-sec-0083,10.40.0.84,workstation,Windows 11,Security,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0084,lt-eng-0084,10.40.0.85,workstation,Windows 11,Engineering,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0085,lt-hr-0085,10.40.0.86,workstation,Windows 11,HR,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0086,lt-fin-0086,10.40.0.87,workstation,Windows 11,Finance,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0087,lt-it-0087,10.40.0.88,workstation,Windows 11,IT,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0088,lt-leg-0088,10.40.0.89,workstation,Windows 11,Legal,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0089,lt-mar-0089,10.40.0.90,workstation,Windows 11,Marketing,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0090,lt-sec-0090,10.40.0.91,workstation,Windows 11,Security,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0091,lt-leg-0091,10.40.0.92,workstation,Windows 11,Legal,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0092,lt-fin-0092,10.40.0.93,workstation,Windows 11,Finance,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0093,lt-leg-0093,10.40.0.94,workstation,Windows 11,Legal,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0094,lt-ope-0094,10.40.0.95,workstation,Windows 11,Operations,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0095,lt-sal-0095,10.40.0.96,workstation,Windows 11,Sales,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0096,lt-leg-0096,10.40.0.97,workstation,Windows 11,Legal,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0097,lt-ope-0097,10.40.0.98,workstation,Windows 11,Operations,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0098,lt-eng-0098,10.40.0.99,workstation,Windows 11,Engineering,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0099,lt-hr-0099,10.40.0.100,workstation,Windows 11,HR,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0100,lt-eng-0100,10.40.0.101,workstation,Windows 11,Engineering,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0101,lt-sec-0101,10.40.0.102,workstation,Windows 11,Security,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0102,lt-leg-0102,10.40.0.103,workstation,Windows 11,Legal,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0103,lt-leg-0103,10.40.0.104,workstation,Windows 11,Legal,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0104,lt-it-0104,10.40.0.105,workstation,Windows 11,IT,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0105,lt-sec-0105,10.40.0.106,workstation,Windows 11,Security,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0106,lt-ope-0106,10.40.0.107,workstation,Windows 11,Operations,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0107,lt-hr-0107,10.40.0.108,workstation,Windows 11,HR,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0108,lt-leg-0108,10.40.0.109,workstation,Windows 11,Legal,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0109,lt-fin-0109,10.40.0.110,workstation,Windows 11,Finance,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0110,lt-hr-0110,10.40.0.111,workstation,Windows 11,HR,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0111,lt-eng-0111,10.40.0.112,workstation,Windows 11,Engineering,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0112,lt-sup-0112,10.40.0.113,workstation,Windows 11,Support,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0113,lt-hr-0113,10.40.0.114,workstation,Windows 11,HR,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0114,lt-fin-0114,10.40.0.115,workstation,Windows 11,Finance,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0115,lt-it-0115,10.40.0.116,workstation,Windows 11,IT,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0116,lt-hr-0116,10.40.0.117,workstation,Windows 11,HR,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0117,lt-eng-0117,10.40.0.118,workstation,Windows 11,Engineering,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0118,lt-eng-0118,10.40.0.119,workstation,Windows 11,Engineering,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0119,lt-ope-0119,10.40.0.120,workstation,Windows 11,Operations,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0120,lt-sec-0120,10.40.0.121,workstation,Windows 11,Security,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0121,lt-hr-0121,10.40.0.122,workstation,Windows 11,HR,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0122,lt-hr-0122,10.40.0.123,workstation,Windows 11,HR,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0123,lt-ope-0123,10.40.0.124,workstation,Windows 11,Operations,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0124,lt-ope-0124,10.40.0.125,workstation,Windows 11,Operations,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0125,lt-it-0125,10.40.0.126,workstation,Windows 11,IT,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0126,lt-mar-0126,10.40.0.127,workstation,Windows 11,Marketing,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0127,lt-mar-0127,10.40.0.128,workstation,Windows 11,Marketing,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0128,lt-it-0128,10.40.0.129,workstation,Windows 11,IT,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0129,lt-fin-0129,10.40.0.130,workstation,Windows 11,Finance,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0130,lt-ope-0130,10.40.0.131,workstation,Windows 11,Operations,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0131,lt-ope-0131,10.40.0.132,workstation,Windows 11,Operations,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0132,lt-sec-0132,10.40.0.133,workstation,Windows 11,Security,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0133,lt-sal-0133,10.40.0.134,workstation,Windows 11,Sales,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0134,lt-ope-0134,10.40.0.135,workstation,Windows 11,Operations,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0135,lt-leg-0135,10.40.0.136,workstation,Windows 11,Legal,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0136,lt-it-0136,10.40.0.137,workstation,Windows 11,IT,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0137,lt-sal-0137,10.40.0.138,workstation,Windows 11,Sales,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0138,lt-hr-0138,10.40.0.139,workstation,Windows 11,HR,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0139,lt-fin-0139,10.40.0.140,workstation,Windows 11,Finance,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0140,lt-eng-0140,10.40.0.141,workstation,Windows 11,Engineering,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0141,lt-ope-0141,10.40.0.142,workstation,Windows 11,Operations,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0142,lt-fin-0142,10.40.0.143,workstation,Windows 11,Finance,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0143,lt-leg-0143,10.40.0.144,workstation,Windows 11,Legal,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0144,lt-fin-0144,10.40.0.145,workstation,Windows 11,Finance,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0145,lt-sec-0145,10.40.0.146,workstation,Windows 11,Security,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0146,lt-it-0146,10.40.0.147,workstation,Windows 11,IT,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0147,lt-eng-0147,10.40.0.148,workstation,Windows 11,Engineering,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0148,lt-sec-0148,10.40.0.149,workstation,Windows 11,Security,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0149,lt-ope-0149,10.40.0.150,workstation,Windows 11,Operations,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0150,lt-eng-0150,10.40.0.151,workstation,Windows 11,Engineering,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0151,lt-mar-0151,10.40.0.152,workstation,Windows 11,Marketing,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0152,lt-ope-0152,10.40.0.153,workstation,Windows 11,Operations,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0153,lt-hr-0153,10.40.0.154,workstation,Windows 11,HR,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0154,lt-fin-0154,10.40.0.155,workstation,Windows 11,Finance,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0155,lt-eng-0155,10.40.0.156,workstation,Windows 11,Engineering,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0156,lt-sal-0156,10.40.0.157,workstation,Windows 11,Sales,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0157,lt-sec-0157,10.40.0.158,workstation,Windows 11,Security,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0158,lt-sal-0158,10.40.0.159,workstation,Windows 11,Sales,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0159,lt-sec-0159,10.40.0.160,workstation,Windows 11,Security,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0160,lt-sec-0160,10.40.0.161,workstation,Windows 11,Security,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0161,lt-it-0161,10.40.0.162,workstation,Windows 11,IT,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0162,lt-sup-0162,10.40.0.163,workstation,Windows 11,Support,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0163,lt-fin-0163,10.40.0.164,workstation,Windows 11,Finance,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0164,lt-fin-0164,10.40.0.165,workstation,Windows 11,Finance,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0165,lt-eng-0165,10.40.0.166,workstation,Windows 11,Engineering,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0166,lt-ope-0166,10.40.0.167,workstation,Windows 11,Operations,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0167,lt-leg-0167,10.40.0.168,workstation,Windows 11,Legal,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0168,lt-it-0168,10.40.0.169,workstation,Windows 11,IT,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0169,lt-sal-0169,10.40.0.170,workstation,Windows 11,Sales,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0170,lt-sup-0170,10.40.0.171,workstation,Windows 11,Support,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0171,lt-sal-0171,10.40.0.172,workstation,Windows 11,Sales,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0172,lt-hr-0172,10.40.0.173,workstation,Windows 11,HR,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0173,lt-fin-0173,10.40.0.174,workstation,Windows 11,Finance,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0174,lt-it-0174,10.40.0.175,workstation,Windows 11,IT,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0175,lt-hr-0175,10.40.0.176,workstation,Windows 11,HR,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0176,lt-ope-0176,10.40.0.177,workstation,Windows 11,Operations,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0177,lt-leg-0177,10.40.0.178,workstation,Windows 11,Legal,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0178,lt-fin-0178,10.40.0.179,workstation,Windows 11,Finance,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0179,lt-mar-0179,10.40.0.180,workstation,Windows 11,Marketing,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0180,lt-sal-0180,10.40.0.181,workstation,Windows 11,Sales,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0181,lt-it-0181,10.40.0.182,workstation,Windows 11,IT,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0182,lt-hr-0182,10.40.0.183,workstation,Windows 11,HR,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0183,lt-ope-0183,10.40.0.184,workstation,Windows 11,Operations,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0184,lt-eng-0184,10.40.0.185,workstation,Windows 11,Engineering,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0185,lt-it-0185,10.40.0.186,workstation,Windows 11,IT,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0186,lt-leg-0186,10.40.0.187,workstation,Windows 11,Legal,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0187,lt-ope-0187,10.40.0.188,workstation,Windows 11,Operations,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0188,lt-mar-0188,10.40.0.189,workstation,Windows 11,Marketing,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0189,lt-sal-0189,10.40.0.190,workstation,Windows 11,Sales,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0190,lt-sup-0190,10.40.0.191,workstation,Windows 11,Support,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0191,lt-sal-0191,10.40.0.192,workstation,Windows 11,Sales,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0192,lt-leg-0192,10.40.0.193,workstation,Windows 11,Legal,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0193,lt-hr-0193,10.40.0.194,workstation,Windows 11,HR,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0194,lt-it-0194,10.40.0.195,workstation,Windows 11,IT,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0195,lt-leg-0195,10.40.0.196,workstation,Windows 11,Legal,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0196,lt-it-0196,10.40.0.197,workstation,Windows 11,IT,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0197,lt-sec-0197,10.40.0.198,workstation,Windows 11,Security,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0198,lt-eng-0198,10.40.0.199,workstation,Windows 11,Engineering,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0199,lt-eng-0199,10.40.0.200,workstation,Windows 11,Engineering,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0200,lt-fin-0200,10.40.0.201,workstation,Windows 11,Finance,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0201,lt-hr-0201,10.40.0.202,workstation,Windows 11,HR,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0202,lt-eng-0202,10.40.0.203,workstation,Windows 11,Engineering,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0203,lt-leg-0203,10.40.0.204,workstation,Windows 11,Legal,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0204,lt-leg-0204,10.40.0.205,workstation,Windows 11,Legal,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0205,lt-sal-0205,10.40.0.206,workstation,Windows 11,Sales,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0206,lt-sal-0206,10.40.0.207,workstation,Windows 11,Sales,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0207,lt-it-0207,10.40.0.208,workstation,Windows 11,IT,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0208,lt-leg-0208,10.40.0.209,workstation,Windows 11,Legal,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0209,lt-mar-0209,10.40.0.210,workstation,Windows 11,Marketing,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0210,lt-sal-0210,10.40.0.211,workstation,Windows 11,Sales,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0211,lt-mar-0211,10.40.0.212,workstation,Windows 11,Marketing,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0212,lt-fin-0212,10.40.0.213,workstation,Windows 11,Finance,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0213,lt-leg-0213,10.40.0.214,workstation,Windows 11,Legal,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0214,lt-hr-0214,10.40.0.215,workstation,Windows 11,HR,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0215,lt-sal-0215,10.40.0.216,workstation,Windows 11,Sales,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0216,lt-it-0216,10.40.0.217,workstation,Windows 11,IT,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0217,lt-fin-0217,10.40.0.218,workstation,Windows 11,Finance,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0218,lt-mar-0218,10.40.0.219,workstation,Windows 11,Marketing,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0219,lt-sec-0219,10.40.0.220,workstation,Windows 11,Security,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0220,lt-mar-0220,10.40.0.221,workstation,Windows 11,Marketing,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0221,lt-sal-0221,10.40.0.222,workstation,Windows 11,Sales,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0222,lt-mar-0222,10.40.0.223,workstation,Windows 11,Marketing,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0223,lt-ope-0223,10.40.0.224,workstation,Windows 11,Operations,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0224,lt-mar-0224,10.40.0.225,workstation,Windows 11,Marketing,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0225,lt-sec-0225,10.40.0.226,workstation,Windows 11,Security,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0226,lt-sup-0226,10.40.0.227,workstation,Windows 11,Support,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0227,lt-sup-0227,10.40.0.228,workstation,Windows 11,Support,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0228,lt-eng-0228,10.40.0.229,workstation,Windows 11,Engineering,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0229,lt-sal-0229,10.40.0.230,workstation,Windows 11,Sales,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0230,lt-sec-0230,10.40.0.231,workstation,Windows 11,Security,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0231,lt-leg-0231,10.40.0.232,workstation,Windows 11,Legal,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0232,lt-sal-0232,10.40.0.233,workstation,Windows 11,Sales,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0233,lt-mar-0233,10.40.0.234,workstation,Windows 11,Marketing,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0234,lt-it-0234,10.40.0.235,workstation,Windows 11,IT,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0235,lt-fin-0235,10.40.0.236,workstation,Windows 11,Finance,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0236,lt-mar-0236,10.40.0.237,workstation,Windows 11,Marketing,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0237,lt-sec-0237,10.40.0.238,workstation,Windows 11,Security,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0238,lt-eng-0238,10.40.0.239,workstation,Windows 11,Engineering,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0239,lt-sup-0239,10.40.0.240,workstation,Windows 11,Support,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0240,lt-ope-0240,10.40.0.241,workstation,Windows 11,Operations,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0241,lt-it-0241,10.40.0.242,workstation,Windows 11,IT,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0242,lt-eng-0242,10.40.0.243,workstation,Windows 11,Engineering,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0243,lt-ope-0243,10.40.0.244,workstation,Windows 11,Operations,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0244,lt-hr-0244,10.40.0.245,workstation,Windows 11,HR,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0245,lt-sal-0245,10.40.0.246,workstation,Windows 11,Sales,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0246,lt-sup-0246,10.40.0.247,workstation,Windows 11,Support,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0247,lt-sec-0247,10.40.0.248,workstation,Windows 11,Security,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0248,lt-sup-0248,10.40.0.249,workstation,Windows 11,Support,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0249,lt-mar-0249,10.40.0.250,workstation,Windows 11,Marketing,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0250,lt-ope-0250,10.40.1.1,workstation,Windows 11,Operations,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0251,lt-eng-0251,10.40.1.2,workstation,Windows 11,Engineering,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0252,lt-sal-0252,10.40.1.3,workstation,Windows 11,Sales,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0253,lt-leg-0253,10.40.1.4,workstation,Windows 11,Legal,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0254,lt-leg-0254,10.40.1.5,workstation,Windows 11,Legal,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0255,lt-fin-0255,10.40.1.6,workstation,Windows 11,Finance,eus@halvorsen.example,3,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0256,lt-sup-0256,10.40.1.7,workstation,Windows 11,Support,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0257,lt-sal-0257,10.40.1.8,workstation,Windows 11,Sales,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0258,lt-sec-0258,10.40.1.9,workstation,Windows 11,Security,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0259,lt-mar-0259,10.40.1.10,workstation,Windows 11,Marketing,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+WKS-0260,lt-sec-0260,10.40.1.11,workstation,Windows 11,Security,eus@halvorsen.example,2,no,prod,PG-WKS,Tue 19:00-23:00
+CLD-0001,i-8609edba64,172.31.1.170,cloud,Amazon Linux 2023,Sales,cloudops@halvorsen.example,4,yes,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0002,i-e3ae057244,172.31.2.166,cloud,Amazon Linux 2023,Sales,cloudops@halvorsen.example,3,yes,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0003,i-26583ff0a7,172.31.3.3,cloud,Amazon Linux 2023,Sales,cloudops@halvorsen.example,2,yes,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0004,i-9ed5f6eebf,172.31.4.12,cloud,Amazon Linux 2023,Operations,cloudops@halvorsen.example,3,yes,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0005,i-5d4c92f57c,172.31.5.171,cloud,Amazon Linux 2023,Sales,cloudops@halvorsen.example,3,yes,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0006,i-9a8558529e,172.31.6.103,cloud,Amazon Linux 2023,Operations,cloudops@halvorsen.example,2,yes,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0007,i-5147679a81,172.31.7.125,cloud,Amazon Linux 2023,Engineering,cloudops@halvorsen.example,3,yes,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0008,i-9ea5cc2eb7,172.31.8.6,cloud,Amazon Linux 2023,Operations,cloudops@halvorsen.example,2,yes,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0009,i-e848fbc95c,172.31.9.180,cloud,Amazon Linux 2023,Engineering,cloudops@halvorsen.example,2,no,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0010,i-593f2a16d0,172.31.10.222,cloud,Amazon Linux 2023,Engineering,cloudops@halvorsen.example,3,no,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0011,i-518aacb396,172.31.11.30,cloud,Amazon Linux 2023,Operations,cloudops@halvorsen.example,2,no,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0012,i-607b0c2bb0,172.31.12.142,cloud,Amazon Linux 2023,Engineering,cloudops@halvorsen.example,3,no,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0013,i-179c5ba844,172.31.13.114,cloud,Amazon Linux 2023,Engineering,cloudops@halvorsen.example,4,no,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0014,i-4dde5b12f6,172.31.14.62,cloud,Amazon Linux 2023,Sales,cloudops@halvorsen.example,2,no,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0015,i-cc5015a29d,172.31.15.178,cloud,Amazon Linux 2023,Operations,cloudops@halvorsen.example,2,no,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0016,i-b9d93b3c6c,172.31.16.225,cloud,Amazon Linux 2023,Engineering,cloudops@halvorsen.example,3,no,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0017,i-854cd1ddf0,172.31.17.91,cloud,Amazon Linux 2023,Engineering,cloudops@halvorsen.example,4,no,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0018,i-81ca84ceb3,172.31.18.219,cloud,Amazon Linux 2023,Operations,cloudops@halvorsen.example,4,no,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0019,i-b290129df7,172.31.19.239,cloud,Amazon Linux 2023,Engineering,cloudops@halvorsen.example,4,no,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0020,i-40e05544b2,172.31.20.176,cloud,Amazon Linux 2023,Operations,cloudops@halvorsen.example,4,no,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0021,i-07076b3c0e,172.31.21.82,cloud,Amazon Linux 2023,Engineering,cloudops@halvorsen.example,4,no,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0022,i-92b8d0d7c7,172.31.22.156,cloud,Amazon Linux 2023,Operations,cloudops@halvorsen.example,4,no,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0023,i-2769d1e69e,172.31.23.151,cloud,Amazon Linux 2023,Engineering,cloudops@halvorsen.example,2,no,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0024,i-8846b147f2,172.31.24.157,cloud,Amazon Linux 2023,Operations,cloudops@halvorsen.example,4,no,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0025,i-85e3c53301,172.31.25.5,cloud,Amazon Linux 2023,Sales,cloudops@halvorsen.example,2,no,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0026,i-0a46e26269,172.31.26.185,cloud,Amazon Linux 2023,Operations,cloudops@halvorsen.example,2,no,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0027,i-dc3042bbcf,172.31.27.214,cloud,Amazon Linux 2023,Operations,cloudops@halvorsen.example,4,no,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0028,i-b58ce93177,172.31.28.190,cloud,Amazon Linux 2023,Sales,cloudops@halvorsen.example,4,no,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0029,i-ea4efc96e7,172.31.29.188,cloud,Amazon Linux 2023,Operations,cloudops@halvorsen.example,2,no,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0030,i-06a2753dbe,172.31.30.139,cloud,Amazon Linux 2023,Operations,cloudops@halvorsen.example,3,no,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0031,i-387c9b6e26,172.31.31.28,cloud,Amazon Linux 2023,Engineering,cloudops@halvorsen.example,3,no,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0032,i-1e76902f83,172.31.32.191,cloud,Amazon Linux 2023,Operations,cloudops@halvorsen.example,2,no,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0033,i-bdac38477a,172.31.33.34,cloud,Amazon Linux 2023,Operations,cloudops@halvorsen.example,2,no,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0034,i-9bc1e5ed51,172.31.34.41,cloud,Amazon Linux 2023,Operations,cloudops@halvorsen.example,2,no,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0035,i-3a322deca5,172.31.35.174,cloud,Amazon Linux 2023,Operations,cloudops@halvorsen.example,4,no,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0036,i-30c6006f90,172.31.36.233,cloud,Amazon Linux 2023,Sales,cloudops@halvorsen.example,3,no,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0037,i-1e8a2b331d,172.31.37.126,cloud,Amazon Linux 2023,Operations,cloudops@halvorsen.example,4,no,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0038,i-e7c6eab874,172.31.38.20,cloud,Amazon Linux 2023,Operations,cloudops@halvorsen.example,3,no,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0039,i-160f0b9ccf,172.31.39.216,cloud,Amazon Linux 2023,Engineering,cloudops@halvorsen.example,2,no,prod,PG-CLOUD,Fri 21:00-23:00
+CLD-0040,i-cc333399ad,172.31.40.246,cloud,Amazon Linux 2023,Engineering,cloudops@halvorsen.example,2,no,prod,PG-CLOUD,Fri 21:00-23:00

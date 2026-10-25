@@ -1,0 +1,495 @@
+<style>
+#dash-root .em { display: grid; gap: var(--cds-gap-lg); font-family: var(--font-anthropic-sans); }
+.em h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
+.em h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; }
+.em p { margin: 0; }
+.em-muted { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.em-take { max-width: 70ch; }
+.em-tabs { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs); border-bottom: 1px solid var(--color-border-line); }
+.em-tab { font: inherit; background: none; border: 0; border-bottom: 2px solid transparent; padding: var(--cds-pad-sm) var(--cds-pad-md); color: var(--color-fg-muted); cursor: pointer; }
+.em-tab[aria-selected="true"] { color: var(--color-fg); border-bottom-color: var(--color-fg); }
+.em-tab:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 2px; }
+.em-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); gap: var(--cds-gap-md); }
+.em-kpi { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-md) var(--cds-pad-lg); display: grid; gap: var(--cds-gap-xs); align-content: start; }
+.em-kpi b { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; line-height: 1.1; }
+.em .em-kpi b { font-weight: 400; }
+.em-kpi.bad b { color: var(--color-bad); }
+.em-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: var(--cds-gap-md); }
+.em-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); display: grid; gap: var(--cds-gap-sm); align-content: start; min-width: 0; }
+.em-chart { position: relative; min-height: 180px; }
+.em-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); border-radius: var(--cds-radius); box-shadow: var(--cds-shadow-popover); padding: var(--cds-pad-xs) var(--cds-pad-sm); font-size: var(--cds-font-size-caption); white-space: nowrap; }
+.em-tip span { color: var(--cds-text-secondary); display: block; }
+.em-tools { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); align-items: center; }
+.em-tools input, .em-tools select { font: inherit; padding: var(--cds-pad-xs) var(--cds-pad-sm); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); background: var(--color-bg); color: var(--color-fg); min-width: 0; }
+.em-tools input { flex: 1 1 14rem; }
+.em-tablebox { max-height: 34rem; overflow: auto; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); }
+.em table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+.em th { position: sticky; top: 0; background: var(--color-panel); text-align: left; font-weight: var(--cds-font-weight-medium); border-bottom: 1px solid var(--color-border-line); padding: 0; z-index: 1; }
+.em th button { font: inherit; background: none; border: 0; color: inherit; cursor: pointer; padding: var(--cds-pad-sm); width: 100%; text-align: inherit; white-space: nowrap; }
+.em th.num, .em td.num { text-align: right; }
+.em td { padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
+.em td.wrap { min-width: 16rem; }
+.em tbody tr { cursor: default; }
+.em tbody tr.pick { cursor: pointer; }
+.em tbody tr.pick:hover td, .em tbody tr[aria-selected="true"] td { background: var(--color-bg); }
+.em-pill { display: inline-block; padding: 0 var(--cds-pad-xs); border-radius: 999px; border: 1px solid currentColor; font-size: var(--cds-font-size-caption); white-space: nowrap; }
+.t-P1, .s-bad { color: var(--color-bad); }
+.t-P2, .s-warn { color: var(--color-warn); }
+.t-P3, .t-P4, .s-mute { color: var(--color-fg-muted); }
+.s-ok { color: var(--color-ok); }
+.em-detail { display: grid; gap: var(--cds-gap-xs); }
+.em-detail dl { display: grid; grid-template-columns: max-content 1fr; gap: var(--cds-gap-xs) var(--cds-gap-md); margin: 0; font-size: var(--cds-font-size-caption); }
+.em-detail dt { color: var(--color-fg-muted); }
+.em-detail dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.em-devs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: var(--cds-gap-md); }
+.em-dev { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-md); display: grid; gap: var(--cds-gap-sm); align-content: start; }
+.em-dev header { display: flex; justify-content: space-between; gap: var(--cds-gap-sm); align-items: baseline; flex-wrap: wrap; }
+.em-dev h3 { margin: 0; font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); }
+.em-dev ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--cds-gap-xs); }
+.em-dev li { border-left: 3px solid var(--cds-chart-muted); padding-left: var(--cds-pad-sm); font-size: var(--cds-font-size-caption); }
+.em-dev li.critical { border-left-color: var(--cds-chart-status-critical); }
+.em-dev li.high { border-left-color: var(--color-warn); }
+.em-dev li b { display: block; font-weight: var(--cds-font-weight-medium); }
+.em-statuses { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); }
+.em-method { max-width: 72ch; display: grid; gap: var(--cds-gap-md); }
+.em-method ol { margin: 0; padding-left: 1.25rem; display: grid; gap: var(--cds-gap-xs); }
+[data-dash-source-state=empty] { color: transparent; }
+[data-dash-source-state=refreshing] { opacity: .5; transition: opacity var(--cds-dur-slow); }
+.em-fail { display: flex; align-items: center; justify-content: center; gap: var(--cds-gap-xs); color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); min-height: inherit; }
+.em-fail::before { content: ""; width: .375rem; height: .375rem; border-radius: 50%; background: var(--color-bad); }
+</style>
+
+<div class="em">
+  <header style="display:grid;gap:var(--cds-gap-xs)">
+    <h1 id="top">Zayin</h1>
+    <p class="em-take dash-skeleton" id="takeaway" data-source="ex_summary" data-field="text">—</p>
+    <p class="em-muted">Sample data for a fictional company. CVE facts are real: CISA KEV catalog <span data-source="ex_meta" data-field="kev_catalog_version" class="dash-skeleton">—</span>, CVSS from the official CVE List. Ranked as of <span data-source="ex_meta" data-field="as_of" class="dash-skeleton" id="asof">—</span>.</p>
+  </header>
+
+  <nav class="em-tabs" role="tablist" aria-label="Views">
+    <button class="em-tab" role="tab" id="tab-queue" data-page="queue" aria-selected="true">Patch queue</button>
+    <button class="em-tab" role="tab" id="tab-edge" data-page="edge" aria-selected="false">Edge devices</button>
+    <button class="em-tab" role="tab" id="tab-findings" data-page="findings" aria-selected="false">All findings</button>
+    <button class="em-tab" role="tab" id="tab-method" data-page="method" aria-selected="false">How ranking works</button>
+  </nav>
+
+  <!-- ======================= PATCH QUEUE -->
+  <section id="queue" data-pg="queue" style="display:grid;gap:var(--cds-gap-lg)">
+    <div class="em-kpis">
+      <div class="em-kpi bad"><span class="em-muted">P1 changes to make now</span><b class="dash-skeleton" data-source="ex_kpis" data-field="p1_changes">—</b></div>
+      <div class="em-kpi bad"><span class="em-muted">Changes already past SLA</span><b class="dash-skeleton" data-source="ex_kpis" data-field="overdue_changes">—</b></div>
+      <div class="em-kpi"><span class="em-muted">Assets in P1 changes</span><b class="dash-skeleton" data-source="ex_kpis" data-field="p1_assets">—</b></div>
+      <div class="em-kpi"><span class="em-muted">Distinct KEV CVEs present</span><b class="dash-skeleton" data-source="ex_kpis" data-field="kev_cves">—</b></div>
+      <div class="em-kpi bad"><span class="em-muted">Edge devices: possible compromise</span><b class="dash-skeleton" data-source="ex_kpis" data-field="edge_compromise">—</b></div>
+    </div>
+
+    <div class="em-grid">
+      <div class="em-card" id="tier-card">
+        <h2>Findings by priority</h2>
+        <p class="em-muted">Each bar splits into findings already past their SLA and those still within it.</p>
+        <div class="em-chart" id="tier-chart" data-source="tier_summary"></div>
+      </div>
+      <div class="em-card" id="product-card">
+        <h2>Products driving P1 work</h2>
+        <p class="em-muted">Assets affected by P1 findings, by product. Fixing the top few clears most urgent work.</p>
+        <div class="em-chart" id="product-chart" data-source="p1_products"></div>
+      </div>
+    </div>
+
+    <div class="em-card" id="plan-card">
+      <h2>Change plan</h2>
+      <p class="em-muted">One change per product, fix and patch group, so one ticket covers many assets. P1 goes out as an emergency change; the rest uses each group's next maintenance window. Select a row for details.</p>
+      <div class="em-tools">
+        <input id="plan-q" type="search" placeholder="Search changes, products, CVEs" aria-label="Search change plan">
+        <select id="plan-tier" aria-label="Priority"><option value="">All priorities</option><option>P1</option><option>P2</option><option>P3</option><option>P4</option></select>
+      </div>
+      <div class="em-tablebox">
+        <table id="plan-table" data-source="ex_plan" data-row-key="change_id">
+          <thead><tr>
+            <th data-field="change_id"><button>Change</button></th>
+            <th data-field="tier"><button>Priority</button></th>
+            <th data-field="product"><button>Product</button></th>
+            <th data-field="asset_count" class="num"><button>Assets</button></th>
+            <th data-field="cve_count" class="num"><button>CVEs</button></th>
+            <th data-field="patch_group"><button>Patch group</button></th>
+            <th data-field="scheduled"><button>Scheduled</button></th>
+            <th data-field="deadline"><button>SLA deadline</button></th>
+            <th data-field="status"><button>Status</button></th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="em-detail" id="plan-detail" hidden>
+        <h2 id="pd-title"></h2>
+        <dl>
+          <dt>Assets</dt><dd id="pd-assets"></dd>
+          <dt>CVEs</dt><dd id="pd-cves"></dd>
+          <dt>Owners</dt><dd id="pd-owners"></dd>
+          <dt>Fix</dt><dd id="pd-fix"></dd>
+          <dt>Schedule</dt><dd id="pd-mode"></dd>
+          <dt>Before patching</dt><dd id="pd-steps"></dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= EDGE -->
+  <section id="edge" data-pg="edge" hidden style="display:grid;gap:var(--cds-gap-lg)">
+    <div class="em-card">
+      <h2>Edge device integrity</h2>
+      <p class="em-muted">Firewalls, VPNs and gateways are the top way in and hard to watch with endpoint tools. Each device is checked for exploited CVEs, failed or missing integrity checks, admins outside the approved list, config drift, exposed management, log silence, end of support and unexpected outbound traffic.</p>
+      <div class="em-statuses" id="edge-status" data-source="edge_status"></div>
+    </div>
+    <div class="em-devs" id="edge-devs" data-source="ex_edge"></div>
+  </section>
+
+  <!-- ======================= FINDINGS -->
+  <section id="findings" data-pg="findings" hidden>
+    <div class="em-card">
+      <h2>All findings, in priority order</h2>
+      <p class="em-muted">Every row lists the reasons behind its priority, so you can check or challenge it.</p>
+      <div class="em-tools">
+        <input id="f-q" type="search" placeholder="Search host, CVE, product, reason" aria-label="Search findings">
+        <select id="f-tier" aria-label="Priority"><option value="">All priorities</option><option>P1</option><option>P2</option><option>P3</option><option>P4</option></select>
+        <span class="em-muted" id="f-count"></span>
+      </div>
+      <div class="em-tablebox">
+        <table id="f-table" data-source="ex_findings" data-row-key="finding_id">
+          <thead><tr>
+            <th data-field="finding_id"><button>ID</button></th>
+            <th data-field="tier"><button>Priority</button></th>
+            <th data-field="cve"><button>CVE</button></th>
+            <th data-field="hostname"><button>Host</button></th>
+            <th data-field="product"><button>Product</button></th>
+            <th data-field="cvss" class="num"><button>CVSS</button></th>
+            <th data-field="kev"><button>KEV</button></th>
+            <th data-field="internet_exposed"><button>Internet</button></th>
+            <th data-field="days_open" class="num"><button>Days open</button></th>
+            <th data-field="sla_breached"><button>Past SLA</button></th>
+            <th data-field="reasons"><button>Why</button></th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= METHOD -->
+  <section id="method" data-pg="method" hidden>
+    <div class="em-card em-method">
+      <h2>How priorities are set</h2>
+      <p>Rules run top to bottom; the first match sets the priority. These thresholds come from the toolkit's policy file and are policy choices, not an industry standard.</p>
+      <ol>
+        <li><b>P1</b>: the CVE is in CISA's Known Exploited Vulnerabilities catalog and the asset is internet-facing or an edge device; or it is in KEV with known ransomware use on an asset of criticality 4 or 5.</li>
+        <li><b>P2</b>: any other KEV CVE; or an internet-facing asset with CVSS of at least <span data-source="ex_meta" data-field="cvss_critical" class="dash-skeleton">—</span> or EPSS of at least <span data-source="ex_meta" data-field="epss_threshold" class="dash-skeleton">—</span>.</li>
+        <li><b>P3</b>: CVSS of at least <span data-source="ex_meta" data-field="cvss_high" class="dash-skeleton">—</span> or EPSS over the threshold. A CVE with no published score also lands here for review instead of being pushed down.</li>
+        <li><b>P4</b>: everything else.</li>
+      </ol>
+      <p>EPSS scores loaded for this run: <span data-source="ex_meta" data-field="epss_loaded" class="dash-skeleton">—</span>. The EPSS feed was not reachable when this sample was built, so EPSS rules did not fire; pass an EPSS file to the toolkit to use them.</p>
+      <p>Inside a priority, findings sort by asset criticality, internet exposure, CVSS, EPSS, a passed KEV due date and days open.</p>
+      <h2>Service levels</h2>
+      <div class="em-tablebox" style="max-height:none" data-source="ex_meta">
+        <table id="sla-table">
+          <thead><tr><th><button>Priority</button></th><th><button>Label</button></th><th class="num"><button>SLA (hours)</button></th><th><button>Bypasses window</button></th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+(() => {
+  const fmtN = d3.format(',');
+  const fmtDT = (s) => { if (!s) return ''; const d = new Date(s.length <= 10 ? s + 'T00:00:00Z' : s + 'Z'); return isNaN(d) ? s : d3.utcFormat('%b %-d, %Y %H:%M')(d); };
+  const fmtD = (s) => { if (!s) return ''; const d = new Date(s.slice(0, 10) + 'T00:00:00Z'); return isNaN(d) ? s : d3.utcFormat('%b %-d, %Y')(d); };
+  window.emFmt = { fmtN, fmtDT, fmtD };
+
+  // ---------- calcs
+  dash.calc('ex_kpis', {
+    title: 'Headline counts', description: 'Counts of P1 changes, overdue changes, P1 assets, distinct KEV CVEs and edge devices flagged as possible compromise.',
+    inputs: ['ex_plan', 'ex_findings', 'ex_edge'],
+    fn: (ex_plan, ex_findings, ex_edge) => [{
+      p1_changes: ex_plan.filter((p) => p.tier === 'P1').length,
+      overdue_changes: ex_plan.filter((p) => p.status === 'Overdue').length,
+      p1_assets: new Set(ex_findings.filter((f) => f.tier === 'P1').map((f) => f.hostname)).size,
+      kev_cves: new Set(ex_findings.filter((f) => f.kev === 'yes').map((f) => f.cve)).size,
+      edge_compromise: ex_edge.filter((e) => e.status === 'Possible compromise').length,
+    }],
+  });
+  dash.calc('tier_summary', {
+    title: 'Findings per priority', description: 'Findings per priority, split by whether the SLA deadline has passed.',
+    inputs: ['ex_findings'],
+    fn: (ex_findings) => ['P1', 'P2', 'P3', 'P4'].map((t) => {
+      const r = ex_findings.filter((f) => f.tier === t);
+      const breached = r.filter((f) => f.sla_breached === 'yes').length;
+      return { tier: t, findings: r.length, breached, within: r.length - breached };
+    }),
+  });
+  dash.calc('p1_products', {
+    title: 'P1 assets by product', description: 'Distinct assets with a P1 finding, per product, top 8.',
+    inputs: ['ex_findings'],
+    fn: (ex_findings) => {
+      const m = new Map();
+      ex_findings.filter((f) => f.tier === 'P1').forEach((f) => { if (!m.has(f.product)) m.set(f.product, new Set()); m.get(f.product).add(f.hostname); });
+      return [...m].map(([product, s]) => ({ product, assets: s.size })).sort((a, b) => b.assets - a.assets).slice(0, 8);
+    },
+  });
+  dash.calc('edge_status', {
+    title: 'Edge devices by status', description: 'Number of edge devices in each integrity status.',
+    inputs: ['ex_edge'],
+    fn: (ex_edge) => ['Possible compromise', 'At risk', 'Needs attention', 'Healthy'].map((status) => ({ status, devices: ex_edge.filter((e) => e.status === status).length })),
+  });
+  dash.calc('ex_summary', {
+    title: 'Takeaway', description: 'One sentence built from the headline counts.',
+    inputs: ['ex_plan', 'ex_edge', 'ex_findings'],
+    fn: (ex_plan, ex_edge, ex_findings) => {
+      const p1 = ex_plan.filter((p) => p.tier === 'P1');
+      const assets = new Set(ex_findings.filter((f) => f.tier === 'P1').map((f) => f.hostname)).size;
+      const top = p1.slice().sort((a, b) => b.asset_count - a.asset_count)[0];
+      const comp = ex_edge.filter((e) => e.status === 'Possible compromise').map((e) => e.hostname);
+      let t = `${p1.length} emergency changes cover ${assets} assets with actively exploited vulnerabilities`;
+      if (top) t += `; the largest is ${top.product} on ${top.asset_count} hosts`;
+      t += '.';
+      if (comp.length) t += ` Investigate ${comp.join(' and ')} for compromise before patching them.`;
+      return [{ text: t }];
+    },
+  });
+
+  // ---------- tabs
+  const tabs = [...document.querySelectorAll('.em-tab')];
+  let page = 'queue';
+  const show = (id, link = true) => {
+    page = id;
+    tabs.forEach((t) => t.setAttribute('aria-selected', String(t.dataset.page === id)));
+    document.querySelectorAll('[data-pg]').forEach((s) => { s.hidden = s.dataset.pg !== id; });
+    if (link) dash.setLink(id);
+    window.emRedraw && window.emRedraw();
+  };
+  tabs.forEach((t) => t.addEventListener('click', () => show(t.dataset.page)));
+  const h = location.hash.slice(1);
+  if (['queue', 'edge', 'findings', 'method'].includes(h)) show(h, false);
+  window.emPage = () => page;
+})();
+</script>
+
+<script>
+(() => {
+  const { fmtN, fmtDT, fmtD } = window.emFmt;
+
+  // ---------- generic sortable table
+  function makeTable(tableId, opts) {
+    const table = document.getElementById(tableId);
+    const tbody = table.querySelector('tbody');
+    const ths = [...table.querySelectorAll('th')];
+    const state = { key: null, dir: 1 };
+    ths.forEach((th) => th.querySelector('button').addEventListener('click', () => {
+      const k = th.dataset.field;
+      state.dir = state.key === k ? -state.dir : (opts.numeric.includes(k) ? -1 : 1);
+      state.key = k;
+      ths.forEach((x) => x.removeAttribute('aria-sort'));
+      th.setAttribute('aria-sort', state.dir > 0 ? 'ascending' : 'descending');
+      draw();
+    }));
+    let rows = [];
+    function draw() {
+      let r = rows.filter(opts.filter);
+      if (state.key) {
+        const k = state.key, num = opts.numeric.includes(k);
+        r = r.slice().sort((a, b) => {
+          const x = a[k], y = b[k];
+          if (num) return ((x ?? -1) - (y ?? -1)) * state.dir;
+          return String(x ?? '').localeCompare(String(y ?? '')) * state.dir;
+        });
+      }
+      tbody.replaceChildren(...r.map((row) => {
+        const tr = document.createElement('tr');
+        tr.dataset.key = row[opts.key];
+        if (opts.onPick) { tr.className = 'pick'; tr.tabIndex = 0; }
+        ths.forEach((th) => {
+          const td = document.createElement('td');
+          const k = th.dataset.field;
+          if (opts.numeric.includes(k)) td.className = 'num';
+          if (opts.wrap && opts.wrap.includes(k)) td.className = 'wrap';
+          const v = row[k];
+          const cell = opts.cell && opts.cell(k, v, row);
+          if (cell) td.append(cell); else td.textContent = v == null ? '' : (typeof v === 'number' ? fmtN(v) : v);
+          tr.append(td);
+        });
+        return tr;
+      }));
+      opts.after && opts.after(r);
+    }
+    if (opts.onPick) {
+      tbody.addEventListener('click', (e) => { const tr = e.target.closest('tr[data-key]'); if (tr) opts.onPick(tr.dataset.key, tr); });
+      tbody.addEventListener('keydown', (e) => { if (e.key === 'Enter') { const tr = e.target.closest('tr[data-key]'); if (tr) opts.onPick(tr.dataset.key, tr); } });
+    }
+    return { set(r) { rows = r; draw(); }, draw };
+  }
+  const pill = (text, cls) => { const s = document.createElement('span'); s.className = 'em-pill ' + cls; s.textContent = text; return s; };
+  const statusCls = { 'Overdue': 's-bad', 'Window misses deadline': 's-warn', 'On track': 's-ok' };
+
+  // ---------- plan table
+  const planQ = document.getElementById('plan-q'), planTier = document.getElementById('plan-tier');
+  let planRows = [], picked = null;
+  const plan = makeTable('plan-table', {
+    key: 'change_id', numeric: ['asset_count', 'cve_count'],
+    filter: (r) => (!planTier.value || r.tier === planTier.value) &&
+      (!planQ.value || [r.change_id, r.product, r.cves, r.assets, r.patch_group].join(' ').toLowerCase().includes(planQ.value.toLowerCase())),
+    cell: (k, v) => k === 'tier' ? pill(v, 't-' + v) : k === 'status' ? pill(v, statusCls[v] || 's-mute')
+      : (k === 'scheduled' || k === 'deadline') ? document.createTextNode(fmtDT(v)) : null,
+    onPick: (id) => { picked = id; detail(); },
+    after: () => document.querySelectorAll('#plan-table tbody tr').forEach((tr) => tr.setAttribute('aria-selected', String(tr.dataset.key === picked))),
+  });
+  planQ.addEventListener('input', plan.draw); planTier.addEventListener('change', plan.draw);
+  function detail() {
+    const box = document.getElementById('plan-detail');
+    const r = planRows.find((x) => x.change_id === picked);
+    box.hidden = !r;
+    if (!r) return;
+    const set = (id, field, text) => { const el = document.getElementById(id); el.textContent = text ?? r[field]; el.dataset.source = 'ex_plan'; el.dataset.field = field; el.dataset.where = 'change_id=' + encodeURIComponent(r.change_id); };
+    set('pd-title', 'product', `${r.change_id}: ${r.product}`);
+    set('pd-assets', 'assets'); set('pd-cves', 'cves'); set('pd-owners', 'owners'); set('pd-fix', 'fix');
+    set('pd-mode', 'schedule_mode'); set('pd-steps', 'pre_steps', r.pre_steps || 'None');
+    document.querySelectorAll('#plan-table tbody tr').forEach((tr) => tr.setAttribute('aria-selected', String(tr.dataset.key === picked)));
+  }
+
+  // ---------- findings table
+  const fQ = document.getElementById('f-q'), fTier = document.getElementById('f-tier');
+  const ftab = makeTable('f-table', {
+    key: 'finding_id', numeric: ['cvss', 'days_open'], wrap: ['reasons'],
+    filter: (r) => (!fTier.value || r.tier === fTier.value) &&
+      (!fQ.value || [r.cve, r.hostname, r.product, r.reasons, r.business_unit].join(' ').toLowerCase().includes(fQ.value.toLowerCase())),
+    cell: (k, v) => k === 'tier' ? pill(v, 't-' + v) : (k === 'cvss' && v != null) ? document.createTextNode(d3.format('.1f')(v)) : null,
+    after: (r) => { document.getElementById('f-count').textContent = `${fmtN(r.length)} shown`; },
+  });
+  fQ.addEventListener('input', ftab.draw); fTier.addEventListener('change', ftab.draw);
+
+  // ---------- helpers for states
+  const fail = (el) => { el.replaceChildren(); const d = document.createElement('div'); d.className = 'em-fail'; d.textContent = 'Failed to load'; el.append(d); };
+  const skel = (el, on) => el.classList.toggle('dash-skeleton', on);
+
+  // ---------- horizontal bar chart
+  function hbars(el, rows, { label, segs, total, tip }) {
+    el.replaceChildren();
+    const W = el.clientWidth; if (!W || !rows.length) return;
+    const bh = 22, gap = 12, top = 4;
+    const H = top + rows.length * (bh + gap);
+    const svg = d3.select(el).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img');
+    const meas = svg.append('text').attr('font-size', 12).style('font-family', 'var(--font-anthropic-sans)');
+    let lw = 0, vw = 0;
+    rows.forEach((r) => { meas.text(label(r)); lw = Math.max(lw, meas.node().getComputedTextLength()); meas.text(fmtN(total(r))); vw = Math.max(vw, meas.node().getComputedTextLength()); });
+    meas.remove();
+    lw = Math.min(lw, W * 0.45);
+    const x0 = lw + 10, x1 = W - vw - 8;
+    const x = d3.scaleLinear([0, d3.max(rows, total) || 1], [0, Math.max(10, x1 - x0)]);
+    const tipEl = document.createElement('div'); tipEl.className = 'em-tip'; tipEl.hidden = true; el.append(tipEl);
+    rows.forEach((r, i) => {
+      const y = top + i * (bh + gap);
+      const g = svg.append('g');
+      const lab = g.append('text').attr('x', 0).attr('y', y + bh / 2).attr('dy', '0.35em').attr('font-size', 12).attr('fill', 'var(--color-fg)').text(label(r));
+      if (lab.node().getComputedTextLength() > lw) { let s = label(r); while (s.length > 3 && lab.node().getComputedTextLength() > lw) { s = s.slice(0, -2); lab.text(s + '…'); } }
+      let cx = x0;
+      segs.forEach((s) => {
+        const w = x(r[s.key]);
+        if (w > 0) g.append('rect').attr('x', cx).attr('y', y).attr('width', w).attr('height', bh).attr('rx', 4).attr('fill', s.color);
+        cx += w;
+      });
+      g.append('text').attr('x', cx + 6).attr('y', y + bh / 2).attr('dy', '0.35em').attr('font-size', 12).attr('fill', 'var(--color-fg-muted)').style('font-variant-numeric', 'tabular-nums').text(fmtN(total(r)));
+      g.append('rect').attr('x', 0).attr('y', y - gap / 2).attr('width', W).attr('height', bh + gap).attr('fill', 'transparent')
+        .on('mousemove', (ev) => {
+          tipEl.hidden = false; tipEl.replaceChildren();
+          const head = document.createElement('span'); head.textContent = label(r); tipEl.append(head);
+          tip(r).forEach((line) => { const d = document.createElement('div'); d.textContent = line; tipEl.append(d); });
+          const [mx] = d3.pointer(ev, el);
+          const tw = tipEl.offsetWidth;
+          tipEl.style.left = Math.max(0, Math.min(mx + 12, el.clientWidth - tw)) + 'px';
+          tipEl.style.top = (y + bh + 4) + 'px';
+        })
+        .on('mouseleave', () => { tipEl.hidden = true; });
+    });
+  }
+
+  // ---------- edge cards
+  const statusPill = { 'Possible compromise': 's-bad', 'At risk': 's-warn', 'Needs attention': 's-mute', 'Healthy': 's-ok' };
+  function edgeCards(el, rows) {
+    el.replaceChildren(...rows.map((d) => {
+      const card = document.createElement('article'); card.className = 'em-dev'; card.id = 'dev-' + d.asset_id;
+      const hd = document.createElement('header');
+      const h3 = document.createElement('h3'); h3.textContent = d.hostname;
+      hd.append(h3, pill(d.status, statusPill[d.status] || 's-mute'));
+      const sub = document.createElement('p'); sub.className = 'em-muted'; sub.textContent = `${d.vendor} ${d.model} · ${d.role}`;
+      const ul = document.createElement('ul');
+      const checks = Array.isArray(d.checks) ? d.checks : (typeof d.checks === 'string' ? JSON.parse(d.checks) : []);
+      if (!checks.length) { const li = document.createElement('li'); li.textContent = 'All checks passed.'; ul.append(li); }
+      checks.forEach((c) => { const li = document.createElement('li'); li.className = c.severity; const b = document.createElement('b'); b.textContent = c.check; li.append(b, document.createTextNode(c.detail)); ul.append(li); });
+      card.append(hd, sub, ul);
+      return card;
+    }));
+  }
+
+  // ---------- main draw
+  function redraw() {
+    const fill = (sel) => document.querySelectorAll(sel);
+    // single-value marks
+    [['ex_kpis', '[data-source="ex_kpis"]'], ['ex_meta', 'span[data-source="ex_meta"]'], ['ex_summary', '#takeaway']].forEach(([id, sel]) => {
+      const d = dash.data(id);
+      fill(sel).forEach((el) => {
+        if (d.status === 'ok' && d.data[0]) {
+          skel(el, false);
+          let v = d.data[0][el.dataset.field];
+          if (el.dataset.field === 'as_of') v = fmtDT(v);
+          else if (el.dataset.field === 'epss_threshold') v = d3.format('.2f')(v);
+          else if (el.dataset.field === 'cvss_critical' || el.dataset.field === 'cvss_high') v = d3.format('.1f')(v);
+          else if (typeof v === 'number') v = fmtN(v);
+          el.textContent = v;
+        } else if (d.status === 'error') { skel(el, false); el.textContent = '—'; }
+        else el.textContent = '—';
+      });
+    });
+
+    const ts = dash.data('tier_summary'), tc = document.getElementById('tier-chart');
+    if (ts.status === 'ok') { skel(tc, false); if (window.emPage() === 'queue') hbars(tc, ts.data, {
+      label: (r) => r.tier, total: (r) => r.findings,
+      segs: [{ key: 'breached', color: 'var(--cds-chart-status-critical)' }, { key: 'within', color: dash.colors[0] }],
+      tip: (r) => [`${fmtN(r.findings)} findings`, `${fmtN(r.breached)} past SLA`, `${fmtN(r.within)} within SLA`],
+    }); }
+    else if (ts.status === 'error') { skel(tc, false); fail(tc); } else { tc.replaceChildren(); skel(tc, true); }
+
+    const pp = dash.data('p1_products'), pc = document.getElementById('product-chart');
+    if (pp.status === 'ok') { skel(pc, false); if (window.emPage() === 'queue') hbars(pc, pp.data, {
+      label: (r) => r.product, total: (r) => r.assets, segs: [{ key: 'assets', color: dash.colors[0] }],
+      tip: (r) => [`${fmtN(r.assets)} assets with a P1 finding`],
+    }); }
+    else if (pp.status === 'error') { skel(pc, false); fail(pc); } else { pc.replaceChildren(); skel(pc, true); }
+
+    const pl = dash.data('ex_plan');
+    if (pl.status === 'ok') { planRows = pl.data; plan.set(pl.data); detail(); }
+
+    const fd = dash.data('ex_findings');
+    if (fd.status === 'ok') ftab.set(fd.data);
+
+    const es = dash.data('edge_status'), esEl = document.getElementById('edge-status');
+    if (es.status === 'ok') esEl.replaceChildren(...es.data.map((r) => pill(`${r.status}: ${fmtN(r.devices)}`, statusPill[r.status])));
+    else if (es.status === 'error') fail(esEl);
+
+    const ed = dash.data('ex_edge'), edEl = document.getElementById('edge-devs');
+    if (ed.status === 'ok') edgeCards(edEl, ed.data); else if (ed.status === 'error') fail(edEl);
+
+    const mt = dash.data('ex_meta'), slaBody = document.querySelector('#sla-table tbody');
+    if (mt.status === 'ok' && mt.data[0]) {
+      const tiers = Array.isArray(mt.data[0].tiers) ? mt.data[0].tiers : JSON.parse(mt.data[0].tiers || '[]');
+      slaBody.replaceChildren(...tiers.map((t) => {
+        const tr = document.createElement('tr');
+        [t.tier, t.label, fmtN(t.sla_hours), t.bypass_maintenance_window ? 'Yes' : 'No'].forEach((v, i) => { const td = document.createElement('td'); if (i === 2) td.className = 'num'; td.textContent = v; tr.append(td); });
+        return tr;
+      }));
+    }
+  }
+  window.emRedraw = redraw;
+  dash.onData(redraw);
+
+  const named = document.getElementById(location.hash.slice(1));
+  if (named && !named.matches('[data-pg]')) named.scrollIntoView();
+})();
+</script>

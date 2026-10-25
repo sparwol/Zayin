@@ -1,0 +1,35 @@
+{
+  "_note": "These are policy choices, not industry standards. Edit them to match your own risk appetite and SLAs.",
+  "exposure": {
+    "tiers": {
+      "P1": {
+        "label": "Act now",
+        "sla_hours": 48,
+        "bypass_maintenance_window": true
+      },
+      "P2": {
+        "label": "Urgent",
+        "sla_hours": 168,
+        "bypass_maintenance_window": false
+      },
+      "P3": {
+        "label": "Scheduled",
+        "sla_hours": 720,
+        "bypass_maintenance_window": false
+      },
+      "P4": {
+        "label": "Track",
+        "sla_hours": 2160,
+        "bypass_maintenance_window": false
+      }
+    },
+    "epss_urgent_threshold": 0.1,
+    "cvss_critical": 9.0,
+    "cvss_high": 7.0,
+    "edge": {
+      "log_silence_hours": 24,
+      "integrity_check_max_age_days": 30,
+      "firmware_stale_days": 180
+    }
+  }
+}

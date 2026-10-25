@@ -1,0 +1,562 @@
+[
+ {
+  "cve": "CVE-2025-68686",
+  "role": "edge",
+  "kev": true,
+  "vendor": "Fortinet",
+  "product": "FortiOS",
+  "cvss": 5.3
+ },
+ {
+  "cve": "CVE-2026-0322",
+  "role": "edge",
+  "kev": true,
+  "vendor": "Palo Alto Networks",
+  "product": "PAN-OS",
+  "cvss": 8.6
+ },
+ {
+  "cve": "CVE-2026-0257",
+  "role": "edge",
+  "kev": true,
+  "vendor": "Palo Alto Networks",
+  "product": "PAN-OS",
+  "cvss": 7.8
+ },
+ {
+  "cve": "CVE-2026-104935",
+  "role": "edge",
+  "kev": true,
+  "vendor": "Ivanti",
+  "product": "Connect Secure",
+  "cvss": 8.6
+ },
+ {
+  "cve": "CVE-2026-88779",
+  "role": "edge",
+  "kev": true,
+  "vendor": "Citrix",
+  "product": "NetScaler",
+  "cvss": 8.7
+ },
+ {
+  "cve": "CVE-2026-88772",
+  "role": "edge",
+  "kev": true,
+  "vendor": "Citrix",
+  "product": "NetScaler",
+  "cvss": 9.5
+ },
+ {
+  "cve": "CVE-2026-20349",
+  "role": "edge",
+  "kev": true,
+  "vendor": "Cisco",
+  "product": "Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD)",
+  "cvss": 8.6
+ },
+ {
+  "cve": "CVE-2026-15409",
+  "role": "edge",
+  "kev": true,
+  "vendor": "SonicWall",
+  "product": "SMA1000 Appliances",
+  "cvss": 10.0
+ },
+ {
+  "cve": "CVE-2026-94127",
+  "role": "edge",
+  "kev": true,
+  "vendor": "F5",
+  "product": "BIG-IP APM",
+  "cvss": 9.3
+ },
+ {
+  "cve": "CVE-2026-50751",
+  "role": "edge",
+  "kev": true,
+  "vendor": "Check Point",
+  "product": "Security Gateway",
+  "cvss": 9.3
+ },
+ {
+  "cve": "CVE-2025-21590",
+  "role": "edge",
+  "kev": true,
+  "vendor": "Juniper",
+  "product": "Junos OS",
+  "cvss": 6.7
+ },
+ {
+  "cve": "CVE-2026-96951",
+  "role": "server",
+  "kev": true,
+  "vendor": "Microsoft",
+  "product": "Windows",
+  "cvss": 8.8
+ },
+ {
+  "cve": "CVE-2026-81963",
+  "role": "server",
+  "kev": true,
+  "vendor": "Microsoft",
+  "product": "Windows",
+  "cvss": 7.8
+ },
+ {
+  "cve": "CVE-2026-65660",
+  "role": "server",
+  "kev": true,
+  "vendor": "Microsoft",
+  "product": "SharePoint",
+  "cvss": 8.8
+ },
+ {
+  "cve": "CVE-2019-1068",
+  "role": "server",
+  "kev": true,
+  "vendor": "Microsoft",
+  "product": "SQL Server",
+  "cvss": 8.8
+ },
+ {
+  "cve": "CVE-2025-22225",
+  "role": "server",
+  "kev": true,
+  "vendor": "VMware",
+  "product": "ESXi",
+  "cvss": 8.2
+ },
+ {
+  "cve": "CVE-2024-37085",
+  "role": "server",
+  "kev": true,
+  "vendor": "VMware",
+  "product": "ESXi",
+  "cvss": 6.8
+ },
+ {
+  "cve": "CVE-2024-38812",
+  "role": "server",
+  "kev": true,
+  "vendor": "VMware",
+  "product": "vCenter Server",
+  "cvss": 9.8
+ },
+ {
+  "cve": "CVE-2023-22527",
+  "role": "server",
+  "kev": true,
+  "vendor": "Atlassian",
+  "product": "Confluence Data Center and Server",
+  "cvss": 10.0
+ },
+ {
+  "cve": "CVE-2026-34486",
+  "role": "server",
+  "kev": true,
+  "vendor": "Apache",
+  "product": "Tomcat",
+  "cvss": 7.5
+ },
+ {
+  "cve": "CVE-2025-24813",
+  "role": "server",
+  "kev": true,
+  "vendor": "Apache",
+  "product": "Tomcat",
+  "cvss": 10.0
+ },
+ {
+  "cve": "CVE-2026-34197",
+  "role": "server",
+  "kev": true,
+  "vendor": "Apache",
+  "product": "ActiveMQ",
+  "cvss": 8.8
+ },
+ {
+  "cve": "CVE-2025-61884",
+  "role": "server",
+  "kev": true,
+  "vendor": "Oracle",
+  "product": "E-Business Suite",
+  "cvss": 7.5
+ },
+ {
+  "cve": "CVE-2023-40044",
+  "role": "server",
+  "kev": true,
+  "vendor": "Progress",
+  "product": "WS_FTP Server",
+  "cvss": 10.0
+ },
+ {
+  "cve": "CVE-2024-6670",
+  "role": "server",
+  "kev": true,
+  "vendor": "Progress",
+  "product": "WhatsUp Gold",
+  "cvss": 9.8
+ },
+ {
+  "cve": "CVE-2026-116056",
+  "role": "general",
+  "kev": false,
+  "vendor": "KodCloud",
+  "product": "KodExplorer",
+  "cvss": 5.3
+ },
+ {
+  "cve": "CVE-2026-116055",
+  "role": "general",
+  "kev": false,
+  "vendor": "SourceCodester",
+  "product": "Performance Indicator System",
+  "cvss": 5.3
+ },
+ {
+  "cve": "CVE-2026-116053",
+  "role": "general",
+  "kev": false,
+  "vendor": "dbcli",
+  "product": "mycli",
+  "cvss": 4.8
+ },
+ {
+  "cve": "CVE-2026-116139",
+  "role": "general",
+  "kev": false,
+  "vendor": "WWBN",
+  "product": "AVideo",
+  "cvss": 5.1
+ },
+ {
+  "cve": "CVE-2026-116140",
+  "role": "general",
+  "kev": false,
+  "vendor": "ImageMagick",
+  "product": "ImageMagick",
+  "cvss": 4.8
+ },
+ {
+  "cve": "CVE-2026-116141",
+  "role": "general",
+  "kev": false,
+  "vendor": "ImageMagick",
+  "product": "ImageMagick",
+  "cvss": 6.9
+ },
+ {
+  "cve": "CVE-2026-116142",
+  "role": "general",
+  "kev": false,
+  "vendor": "ImageMagick",
+  "product": "ImageMagick",
+  "cvss": 4.8
+ },
+ {
+  "cve": "CVE-2026-116143",
+  "role": "general",
+  "kev": false,
+  "vendor": "ImageMagick",
+  "product": "ImageMagick",
+  "cvss": 4.8
+ },
+ {
+  "cve": "CVE-2026-116144",
+  "role": "general",
+  "kev": false,
+  "vendor": "ImageMagick",
+  "product": "ImageMagick",
+  "cvss": 4.8
+ },
+ {
+  "cve": "CVE-2026-116145",
+  "role": "general",
+  "kev": false,
+  "vendor": "ImageMagick",
+  "product": "ImageMagick",
+  "cvss": 1.8
+ },
+ {
+  "cve": "CVE-2026-116146",
+  "role": "general",
+  "kev": false,
+  "vendor": "ImageMagick",
+  "product": "ImageMagick",
+  "cvss": 6.3
+ },
+ {
+  "cve": "CVE-2026-116147",
+  "role": "general",
+  "kev": false,
+  "vendor": "ImageMagick",
+  "product": "ImageMagick",
+  "cvss": 6.3
+ },
+ {
+  "cve": "CVE-2026-116148",
+  "role": "general",
+  "kev": false,
+  "vendor": "ImageMagick",
+  "product": "ImageMagick",
+  "cvss": 4.8
+ },
+ {
+  "cve": "CVE-2026-116149",
+  "role": "general",
+  "kev": false,
+  "vendor": "ImageMagick",
+  "product": "ImageMagick",
+  "cvss": 7.2
+ },
+ {
+  "cve": "CVE-2026-116150",
+  "role": "general",
+  "kev": false,
+  "vendor": "ImageMagick",
+  "product": "ImageMagick",
+  "cvss": 2.3
+ },
+ {
+  "cve": "CVE-2026-116151",
+  "role": "general",
+  "kev": false,
+  "vendor": "ImageMagick",
+  "product": "ImageMagick",
+  "cvss": 6.3
+ },
+ {
+  "cve": "CVE-2026-116152",
+  "role": "general",
+  "kev": false,
+  "vendor": "ImageMagick",
+  "product": "ImageMagick",
+  "cvss": 6.9
+ },
+ {
+  "cve": "CVE-2026-116153",
+  "role": "general",
+  "kev": false,
+  "vendor": "ImageMagick",
+  "product": "ImageMagick",
+  "cvss": 2.0
+ },
+ {
+  "cve": "CVE-2026-116154",
+  "role": "general",
+  "kev": false,
+  "vendor": "ImageMagick",
+  "product": "ImageMagick",
+  "cvss": 6.9
+ },
+ {
+  "cve": "CVE-2026-116155",
+  "role": "general",
+  "kev": false,
+  "vendor": "ImageMagick",
+  "product": "ImageMagick",
+  "cvss": 6.9
+ },
+ {
+  "cve": "CVE-2026-116156",
+  "role": "general",
+  "kev": false,
+  "vendor": "ImageMagick",
+  "product": "ImageMagick",
+  "cvss": 4.8
+ },
+ {
+  "cve": "CVE-2026-116157",
+  "role": "general",
+  "kev": false,
+  "vendor": "ImageMagick",
+  "product": "ImageMagick",
+  "cvss": 4.8
+ },
+ {
+  "cve": "CVE-2026-116158",
+  "role": "general",
+  "kev": false,
+  "vendor": "ImageMagick",
+  "product": "ImageMagick",
+  "cvss": 2.0
+ },
+ {
+  "cve": "CVE-2026-116159",
+  "role": "general",
+  "kev": false,
+  "vendor": "ImageMagick",
+  "product": "ImageMagick",
+  "cvss": 4.8
+ },
+ {
+  "cve": "CVE-2026-116160",
+  "role": "general",
+  "kev": false,
+  "vendor": "ImageMagick",
+  "product": "ImageMagick",
+  "cvss": 4.8
+ },
+ {
+  "cve": "CVE-2026-116161",
+  "role": "general",
+  "kev": false,
+  "vendor": "parse-community",
+  "product": "parse-server",
+  "cvss": 6.0
+ },
+ {
+  "cve": "CVE-2026-116162",
+  "role": "general",
+  "kev": false,
+  "vendor": "parse-community",
+  "product": "parse-server",
+  "cvss": 2.1
+ },
+ {
+  "cve": "CVE-2026-116163",
+  "role": "general",
+  "kev": false,
+  "vendor": "parse-community",
+  "product": "parse-server",
+  "cvss": 9.1
+ },
+ {
+  "cve": "CVE-2026-116164",
+  "role": "general",
+  "kev": false,
+  "vendor": "parse-community",
+  "product": "parse-server",
+  "cvss": 6.3
+ },
+ {
+  "cve": "CVE-2026-116165",
+  "role": "general",
+  "kev": false,
+  "vendor": "parse-community",
+  "product": "parse-server",
+  "cvss": 8.8
+ },
+ {
+  "cve": "CVE-2026-116166",
+  "role": "general",
+  "kev": false,
+  "vendor": "siyuan-note",
+  "product": "siyuan",
+  "cvss": 7.6
+ },
+ {
+  "cve": "CVE-2026-116167",
+  "role": "general",
+  "kev": false,
+  "vendor": "siyuan-note",
+  "product": "siyuan",
+  "cvss": 7.6
+ },
+ {
+  "cve": "CVE-2026-116168",
+  "role": "general",
+  "kev": false,
+  "vendor": "siyuan-note",
+  "product": "siyuan",
+  "cvss": 6.9
+ },
+ {
+  "cve": "CVE-2026-116169",
+  "role": "general",
+  "kev": false,
+  "vendor": "siyuan-note",
+  "product": "siyuan",
+  "cvss": 5.1
+ },
+ {
+  "cve": "CVE-2026-116170",
+  "role": "general",
+  "kev": false,
+  "vendor": "siyuan-note",
+  "product": "siyuan",
+  "cvss": 6.9
+ },
+ {
+  "cve": "CVE-2026-116171",
+  "role": "general",
+  "kev": false,
+  "vendor": "siyuan-note",
+  "product": "siyuan",
+  "cvss": 8.7
+ },
+ {
+  "cve": "CVE-2026-116172",
+  "role": "general",
+  "kev": false,
+  "vendor": "vllm-project",
+  "product": "vllm",
+  "cvss": 8.2
+ },
+ {
+  "cve": "CVE-2026-116173",
+  "role": "general",
+  "kev": false,
+  "vendor": "vllm-project",
+  "product": "vllm",
+  "cvss": 8.2
+ },
+ {
+  "cve": "CVE-2026-116174",
+  "role": "general",
+  "kev": false,
+  "vendor": "vllm-project",
+  "product": "vllm",
+  "cvss": 8.2
+ },
+ {
+  "cve": "CVE-2026-116175",
+  "role": "general",
+  "kev": false,
+  "vendor": "vllm-project",
+  "product": "vllm",
+  "cvss": 7.1
+ },
+ {
+  "cve": "CVE-2026-116176",
+  "role": "general",
+  "kev": false,
+  "vendor": "vllm-project",
+  "product": "vllm",
+  "cvss": 8.8
+ },
+ {
+  "cve": "CVE-2026-116177",
+  "role": "general",
+  "kev": false,
+  "vendor": "vllm-project",
+  "product": "vllm",
+  "cvss": 8.7
+ },
+ {
+  "cve": "CVE-2026-116178",
+  "role": "general",
+  "kev": false,
+  "vendor": "vllm-project",
+  "product": "vllm",
+  "cvss": 8.2
+ },
+ {
+  "cve": "CVE-2026-116179",
+  "role": "general",
+  "kev": false,
+  "vendor": "vllm-project",
+  "product": "vllm",
+  "cvss": 8.7
+ },
+ {
+  "cve": "CVE-2026-116180",
+  "role": "general",
+  "kev": false,
+  "vendor": "vllm-project",
+  "product": "vllm",
+  "cvss": 8.3
+ }
+]
