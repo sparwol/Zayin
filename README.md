@@ -65,3 +65,7 @@ Thresholds and SLAs live in `zayin/policy.json`. They are policy choices, not in
 - Plans patches and writes tickets; it does not install anything.
 - Edge checks rely on data you collect (vendor integrity tools, config backups, SIEM timestamps, flow logs). It does not log into devices.
 - Sample data: the company, hosts and logs are invented (IPs use RFC 5737 documentation ranges). CVE IDs, KEV status and CVSS scores are real, pulled 2026-10-25 (KEV catalog 2026.10.23).
+
+## License
+
+Zayin is source-available under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/): free to use, modify, and share for **noncommercial** purposes. **Commercial use requires a separate paid license** — contact sean@sparwol.com. See [LICENSE](LICENSE).
